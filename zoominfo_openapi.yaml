@@ -1,0 +1,39 @@
+openapi: 3.0.0
+info:
+  title: ZoomInfo GTM API
+  version: 1.0.0
+servers:
+  - url: https://api.zoominfo.com/gtm
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+security:
+  - bearerAuth: []
+paths:
+  /data/v1/contacts/search:
+    post:
+      summary: Search Contacts
+      operationId: searchContacts
+      responses:
+        '200': {description: OK}
+  /data/v1/companies/search:
+    post:
+      summary: Search Companies
+      operationId: searchCompanies
+      responses:
+        '200': {description: OK}
+  /data/v1/contacts/enrich:
+    post:
+      summary: Enrich Contacts
+      operationId: enrichContacts
+      responses:
+        '200': {description: OK}
+  /data/v1/companies/enrich:
+    post:
+      summary: Enrich Companies
+      operationId: enrichCompanies
+      responses:
+        '200': {description: OK}
